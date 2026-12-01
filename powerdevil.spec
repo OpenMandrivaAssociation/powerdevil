@@ -58,6 +58,8 @@ BuildRequires: cmake(KF6KCMUtils)
 BuildRequires: cmake(KF6Auth)
 BuildRequires: cmake(KF6Notifications)
 BuildRequires: cmake(KF6XmlGui)
+BuildRequires: cmake(KF6Crash)
+BuildRequires: cmake(KF6I18n)
 BuildRequires: cmake(LayerShellQt)
 BuildRequires: cmake(DDCUtil)
 # Sonic also provides these names at 6.7. The version keeps that stack out.
